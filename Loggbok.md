@@ -1,13 +1,13 @@
 # 2018-02-09
 ## Vad har jag gjort idag?
-* KEK
+* Idag har jag fixat så att ikonen för menyn är på rätt ställe och jag har löst ett problem med mina grids. Jag har också lärt mig mer om hur jag gör grids i grids. 
 
 ## Vad var svårt idag
 
-* KEK
+* Jag tyckte det var svårt när mitt CSS inte funkade som jag trodde det skulle göra och ingenting lyckades ändra det. Sen helt plötsligt funkade det men jag förstod inte varför. Jag tyckte också det var svårt att koncentrera mig hela passet.
 
 ## Vad ska jag göra nästa gång?
-* KEK
+* Nästa gång ska jag flytta själva menyn och börja med att skapa resten av designen på hemsidan. Med fokus på en fungerande meny.
 
 
 2 - Februari
