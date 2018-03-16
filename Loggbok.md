@@ -1,4 +1,12 @@
-#2018-033-08
+#2018-03-16
+## Vad har jag gjort idag
+* Idag har jag förbättrat min bild i Photoshop och jag har börjat implementera stasis.
+##Vad var svårt idag
+* Jag visste inte hur jag skulle göra med css filerna. Efteråt så fick jag hjälp av eric och nu vet jag hur jag ska göra nästa gång
+## Vad ska jag göra nästa gång
+* Nästa gång ska jag göra färdigt stasis. Det jag ska göra är att optimera css filerna också och jag ska se till att alla andra filer fungerar som de ska.
+
+#2018-03-08
 ## Vad har jag gjort idag
 * Idag så har jag jobbat med huvudsidan. Jag har lyckats få menyn att bete sig som jag vill och har också lyckats animera den. Jag har också skapat knappar som går att placera över en bakgrundsbild.
 
